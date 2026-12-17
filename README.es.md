@@ -79,6 +79,15 @@
 <p><a href="https://github.com/CarlosRolan/bushy_frontend">Frontend</a> · <a href="https://github.com/CarlosRolan/bushy_backend">Backend</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/CarlosRolan/D-D">D-D</a></h3>
+<p>Juego de mazmorras 3D por turnos en el navegador, inspirado en los juegos de rol de mesa: mueve héroes, lucha contra monstruos y explora bajo la niebla de guerra.</p>
+<p><img src="https://skillicons.dev/icons?i=threejs,js,html,css" alt="Three.js, JavaScript, HTML, CSS"></p>
+<p><a href="https://d-d-eta.vercel.app">Jugar</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 <details>

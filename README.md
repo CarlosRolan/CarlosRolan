@@ -80,6 +80,15 @@
 <p><a href="https://github.com/CarlosRolan/bushy_frontend">Frontend</a> · <a href="https://github.com/CarlosRolan/bushy_backend">Backend</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/CarlosRolan/D-D">D-D</a></h3>
+<p>Turn-based 3D dungeon crawler in the browser, inspired by tabletop RPGs: move heroes, fight monsters, explore through fog of war.</p>
+<p><img src="https://skillicons.dev/icons?i=threejs,js,html,css" alt="Three.js, JavaScript, HTML, CSS"></p>
+<p><a href="https://d-d-eta.vercel.app">Play it</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 <details>
