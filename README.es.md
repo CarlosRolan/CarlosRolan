@@ -1,17 +1,18 @@
 <div align="center">
 
-<img src="banner.svg" alt="Carlos Rolán Díaz, AV / Full-Stack Engineer" width="100%">
+<a href="https://www.carlosrolandiaz.dev/"><img src="banner.svg" alt="Carlos Rolán Díaz, AV / Full-Stack Engineer. Portfolio: carlosrolandiaz.dev" width="100%"></a>
 
 <p><a href="README.md">English</a> · <b>Español</b></p>
 
 <p>Trabajo con sistemas profesionales de audio y vídeo, y desarrollo aplicaciones web, aplicaciones Android y juegos.<br>Vivo en Garmisch, Alemania.</p>
 
 <p>
-<a href="https://www.linkedin.com/in/carlos-rol%C3%A1n-d%C3%ADaz-716a16212/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:carlosrolandiaz@gmail.com"><img src="https://img.shields.io/badge/Email-B3261E?style=for-the-badge" alt="Email"></a>
-<a href="https://github.com/CarlosRolan/CarlosRolanDoc/blob/main/CV.md"><img src="https://img.shields.io/badge/CV-0F4C4A?style=for-the-badge" alt="CV"></a>
-<a href="https://github.com/CarlosRolan/CarlosRolanDoc/blob/main/CartaRecomendacion.md"><img src="https://img.shields.io/badge/Carta%20de%20recomendaci%C3%B3n-A85B00?style=for-the-badge" alt="Carta de recomendación"></a>
-<a href="https://www.know.ee/9a6fapZg9HK"><img src="https://img.shields.io/badge/Tarjeta%20de%20contacto-444C56?style=for-the-badge" alt="Tarjeta de contacto"></a>
+<a href="https://www.carlosrolandiaz.dev/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/carlos-rol%C3%A1n-d%C3%ADaz-716a16212/"><img src="https://img.shields.io/badge/LinkedIn-111D35?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:carlosrolandiaz@gmail.com"><img src="https://img.shields.io/badge/Email-111D35?style=for-the-badge" alt="Email"></a>
+<a href="https://github.com/CarlosRolan/CarlosRolanDoc/blob/main/CV.md"><img src="https://img.shields.io/badge/CV-111D35?style=for-the-badge" alt="CV"></a>
+<a href="https://github.com/CarlosRolan/CarlosRolanDoc/blob/main/CartaRecomendacion.md"><img src="https://img.shields.io/badge/Carta%20de%20recomendaci%C3%B3n-111D35?style=for-the-badge" alt="Carta de recomendación"></a>
+<a href="https://www.know.ee/9a6fapZg9HK"><img src="https://img.shields.io/badge/Tarjeta%20de%20contacto-111D35?style=for-the-badge" alt="Tarjeta de contacto"></a>
 </p>
 
 </div>
@@ -31,9 +32,9 @@
 
 <p>
 <b>Sistemas AV</b><br>
-<img src="https://img.shields.io/badge/Mezcla%20de%20v%C3%ADdeo-0F4C4A?style=for-the-badge" alt="Mezcla de vídeo">
-<img src="https://img.shields.io/badge/Allen%20%26%20Heath%20SQ--6-0F4C4A?style=for-the-badge" alt="Allen &amp; Heath SQ-6">
-<img src="https://img.shields.io/badge/Crestron-0F4C4A?style=for-the-badge" alt="Crestron">
+<img src="https://img.shields.io/badge/Mezcla%20de%20v%C3%ADdeo-111D35?style=for-the-badge" alt="Mezcla de vídeo">
+<img src="https://img.shields.io/badge/Allen%20%26%20Heath%20SQ--6-111D35?style=for-the-badge" alt="Allen &amp; Heath SQ-6">
+<img src="https://img.shields.io/badge/Crestron-111D35?style=for-the-badge" alt="Crestron">
 </p>
 
 </div>
