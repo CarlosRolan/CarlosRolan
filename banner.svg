@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Carlos Rolán Díaz, Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f2a"/><stop offset="1" stop-color="#0f4c4a"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="16" fill="url(#grid)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="70" y="138" font-size="64" font-weight="700" fill="#fff">Carlos Rolán Díaz</text>
+    <text x="72" y="192" font-size="30" fill="#7fe0c8">Full-Stack Developer</text>
+  </g>
+  <g fill="none" stroke="#7fe0c8" stroke-width="3" stroke-linejoin="round">
+    <path d="M1000 45L1085 92V188L1000 235L915 188V92Z"/>
+    <path d="M915 92L1000 140L1085 92M1000 140V235"/>
+    <path d="M1000 45V140M915 188L1000 140L1085 188" stroke-opacity=".3"/>
+  </g>
+  <g fill="#ffb454"><circle cx="1000" cy="45" r="6"/><circle cx="1085" cy="92" r="6"/><circle cx="1085" cy="188" r="6"/><circle cx="1000" cy="235" r="6"/><circle cx="915" cy="188" r="6"/><circle cx="915" cy="92" r="6"/><circle cx="1000" cy="140" r="6"/></g>
+</svg>

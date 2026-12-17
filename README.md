@@ -1,66 +1,84 @@
-# FULLSTACK DEVELOPER
+<div align="center">
 
-**Location:** Munich, Spain  
-**Phone:** +34682771473  
-**Email:** <carlosrolandiaz@gmail.com>  
-**LinkedIn:** https://www.linkedin.com/in/carlos-rol%C3%A1n-d%C3%ADaz-716a16212/
+<img src="banner.svg" alt="Carlos Rolán Díaz, Full-Stack Developer" width="100%">
 
-## [Contact Card](https://www.know.ee/9a6fapZg9HK)
+<p><b>English</b> · <a href="README.es.md">Español</a></p>
 
-## [Curriculum Vitae](https://github.com/CarlosRolan/CarlosRolanDoc/blob/main/CV.md)
-## [Recommendation Letter](https://github.com/CarlosRolan/CarlosRolanDoc/blob/main/CartaRecomendacion.md)
+<p>I build web apps, Android apps and games.<br>Based in Munich, Germany.</p>
 
-## Most Used Languages/Tools
-  <p align="center">
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
-  </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a>
-  <a href="https://cordova.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cordova/apache_cordova-icon.svg" alt="apachecordova" width="40" height="40"/> </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a>
- </p>
- <p align="center">
- <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-  <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a>
-   <a href="https://www.python.org" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-</a>
-   <a href="https://huggingface.co" target="_blank" rel="noreferrer">
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="huggingface" width="40" height="40"/>
-</a>
-<a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="machine-learning" width="40" height="40"/>
-</a>
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40"/>
-
-</p>
-
-### Profile Views
 <p>
-  <img src="https://profile-counter.glitch.me/CarlosRolan/count.svg" />
-  <a href="https://github.com/CarlosRolan?tab=followers"><img src="https://img.shields.io/github/followers/CarlosRolan?label=Followers&style=social" alt="GitHub Badge"></a>
+<a href="https://www.linkedin.com/in/carlos-rol%C3%A1n-d%C3%ADaz-716a16212/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:carlosrolandiaz@gmail.com"><img src="https://img.shields.io/badge/Email-B3261E?style=for-the-badge" alt="Email"></a>
+<a href="https://github.com/CarlosRolan/CarlosRolanDoc/blob/main/CV.md"><img src="https://img.shields.io/badge/CV-0F4C4A?style=for-the-badge" alt="CV"></a>
+<a href="https://github.com/CarlosRolan/CarlosRolanDoc/blob/main/CartaRecomendacion.md"><img src="https://img.shields.io/badge/Recommendation%20letter-A85B00?style=for-the-badge" alt="Recommendation letter"></a>
+<a href="https://www.know.ee/9a6fapZg9HK"><img src="https://img.shields.io/badge/Contact%20card-444C56?style=for-the-badge" alt="Contact card"></a>
+</p>
+<p><sub>The CV and the letter are in Spanish.</sub></p>
+
+</div>
+
+## Languages and tools
+
+<div align="center">
+
+<p><img src="https://skillicons.dev/icons?i=js,ts,java,py,php,bash,html,css,sass,angular,nodejs,bootstrap,webpack,androidstudio,mysql,postgres,firebase,docker,git,linux,postman,tensorflow,pytorch,threejs,godot&amp;perline=13" alt="JavaScript, TypeScript, Java, Python, PHP, Bash, HTML, CSS, Sass, Angular, Node.js, Bootstrap, Webpack, Android, MySQL, PostgreSQL, Firebase, Docker, Git, Linux, Postman, TensorFlow, PyTorch, Three.js, Godot"></p>
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" alt="Ionic" title="Ionic" width="44" height="44">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cordova/cordova-original.svg" alt="Apache Cordova" title="Apache Cordova" width="44" height="44">&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" title="SQL Server" width="44" height="44">&nbsp;
+<img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" title="Hugging Face" width="44" height="44">
 </p>
 
-### GitHub Statistics
-![Github Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CarlosRolan&theme=default)
-![Github Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CarlosRolan&theme=default)
-![Github Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=CarlosRolan&theme=default)
+</div>
 
-### Project Examples 
-- A very simple graphics engine in Java without libraries, capable of rendering basic geometric shapes
-- A client-server chat implemented in Java
-- Online multiplayer games built with JavaScript and deployed using XAMPP
-- An Odoo module used as a template for future modules
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/CarlosRolan/server-boot">server-boot</a></h3>
+<p>Sets up a Proxmox VE 9 server and adds Claude Code and a file explorer to its web panel.</p>
+<p><img src="https://skillicons.dev/icons?i=py,bash,linux" alt="Python, Bash, Linux"></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/CarlosRolan/AV_gesture">Gesture Controller</a></h3>
+<p>Recognises hand gestures live in the browser and turns them into volume controls.</p>
+<p><img src="https://skillicons.dev/icons?i=py,tensorflow,js" alt="Python, TensorFlow, JavaScript"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/CarlosRolan/rotm">ROTM</a></h3>
+<p>Third-person action RPG prototype with a low-poly, pixel-texture look. In progress.</p>
+<p><img src="https://skillicons.dev/icons?i=godot" alt="Godot"></p>
+</td>
+<td width="50%" valign="top">
+<h3>Bushy Labyrinth</h3>
+<p>3D multiplayer browser game for up to three players.</p>
+<p><img src="https://skillicons.dev/icons?i=threejs,js,nodejs" alt="Three.js, JavaScript, Node.js"></p>
+<p><a href="https://github.com/CarlosRolan/bushy_frontend">Frontend</a> · <a href="https://github.com/CarlosRolan/bushy_backend">Backend</a></p>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Earlier projects</b></summary>
+<ul>
+<li><a href="https://github.com/CarlosRolan/PolyRender">PolyRender</a>: a simple 3D graphics engine in Java that renders basic shapes</li>
+<li>Java chat: <a href="https://github.com/CarlosRolan/ChatClient">client</a> · <a href="https://github.com/CarlosRolan/ChatServer">server</a></li>
+<li><a href="https://github.com/CarlosRolan/odoo_m0">odoo_m0</a>: an Odoo module used as a template for new ones</li>
+</ul>
+</details>
+
+## GitHub statistics
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CarlosRolan&amp;theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CarlosRolan&amp;theme=default" alt="Activity over the last year" width="98%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CarlosRolan&amp;theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CarlosRolan&amp;theme=default" alt="Top languages by commit" width="32%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CarlosRolan&amp;theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CarlosRolan&amp;theme=default" alt="Top languages by repository" width="32%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CarlosRolan&amp;theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CarlosRolan&amp;theme=default" alt="Overall GitHub stats" width="32%"></picture>
+
+</div>
