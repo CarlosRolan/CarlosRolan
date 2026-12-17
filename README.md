@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="banner.svg" alt="Carlos Rolán Díaz, Full-Stack Developer" width="100%">
+<img src="banner.svg" alt="Carlos Rolán Díaz, AV / Full-Stack Engineer" width="100%">
 
 <p><b>English</b> · <a href="README.es.md">Español</a></p>
 
-<p>I build web apps, Android apps and games.<br>Based in Munich, Germany.</p>
+<p>I work with professional audio and video systems, and I build web apps, Android apps and games.<br>Based in Garmisch, Germany.</p>
 
 <p>
 <a href="https://www.linkedin.com/in/carlos-rol%C3%A1n-d%C3%ADaz-716a16212/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -30,9 +30,28 @@
 <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" title="Hugging Face" width="44" height="44">
 </p>
 
+<p>
+<b>AV systems</b><br>
+<img src="https://img.shields.io/badge/Video%20switching-0F4C4A?style=for-the-badge" alt="Video switching">
+<img src="https://img.shields.io/badge/Allen%20%26%20Heath%20SQ--6-0F4C4A?style=for-the-badge" alt="Allen &amp; Heath SQ-6">
+<img src="https://img.shields.io/badge/Crestron-0F4C4A?style=for-the-badge" alt="Crestron">
+</p>
+
 </div>
 
-## Projects
+## AV projects
+
+<table>
+<tr>
+<td width="1000" valign="top">
+<h3><a href="https://github.com/CarlosRolan/AV_gesture">Gesture Controller</a></h3>
+<p>Recognises hand gestures live in the browser and turns them into volume controls.</p>
+<p><img src="https://skillicons.dev/icons?i=py,tensorflow,js" alt="Python, TensorFlow, JavaScript"></p>
+</td>
+</tr>
+</table>
+
+## Full-stack projects
 
 <table>
 <tr>
@@ -42,18 +61,13 @@
 <p><img src="https://skillicons.dev/icons?i=py,bash,linux" alt="Python, Bash, Linux"></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/CarlosRolan/AV_gesture">Gesture Controller</a></h3>
-<p>Recognises hand gestures live in the browser and turns them into volume controls.</p>
-<p><img src="https://skillicons.dev/icons?i=py,tensorflow,js" alt="Python, TensorFlow, JavaScript"></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/CarlosRolan/rotm">ROTM</a></h3>
 <p>Third-person action RPG prototype with a low-poly, pixel-texture look. In progress.</p>
 <p><img src="https://skillicons.dev/icons?i=godot" alt="Godot"></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <h3>Bushy Labyrinth</h3>
 <p>3D multiplayer browser game for up to three players.</p>
 <p><img src="https://skillicons.dev/icons?i=threejs,js,nodejs" alt="Three.js, JavaScript, Node.js"></p>
