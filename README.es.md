@@ -66,7 +66,12 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+<h3><a href="https://github.com/CarlosRolan/Rick_Morty_Proyect">Rick &amp; Morty Explorer</a></h3>
+<p>Haz una pregunta sobre la serie con tus palabras; Claude la convierte en SQL y recibes una gráfica.</p>
+<p><img src="https://skillicons.dev/icons?i=py,fastapi,postgres,js" alt="Python, FastAPI, PostgreSQL, JavaScript"></p>
+</td>
+<td width="50%" valign="top">
 <h3>Bushy Labyrinth</h3>
 <p>Juego multijugador 3D en el navegador para hasta tres jugadores.</p>
 <p><img src="https://skillicons.dev/icons?i=threejs,js,nodejs" alt="Three.js, JavaScript, Node.js"></p>
